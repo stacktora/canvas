@@ -1,0 +1,70 @@
+{
+  "stacktora": 1,
+  "generatedAt": "2026-06-28",
+  "stack": {
+    "runtime": "python",
+    "version": "3.12",
+    "datastores": [
+      "postgres",
+      "clickhouse"
+    ],
+    "services": [],
+    "tools": {
+      "packageManager": "pip",
+      "linter": "ruff",
+      "formatter": "black"
+    },
+    "config": {
+      "appName": "app",
+      "appPort": 8000,
+      "hotReload": true,
+      "seed": true,
+      "healthGate": true,
+      "worker": true,
+      "env": [
+        {
+          "key": "PYTHONUNBUFFERED",
+          "value": "1"
+        },
+        {
+          "key": "LOG_LEVEL",
+          "value": "debug"
+        }
+      ],
+      "outputs": {
+        "dockerfile": true,
+        "k8s": false,
+        "editorconfig": true,
+        "precommit": true,
+        "taskfile": false,
+        "envrc": false,
+        "gitpod": false,
+        "devcontainer": false,
+        "aliases": false
+      },
+      "svc": {
+        "postgres": {
+          "version": "18",
+          "port": 5432
+        },
+        "kafka": {
+          "version": "4.0.0",
+          "port": 9092
+        },
+        "clickhouse": {
+          "version": "26.3",
+          "port": 8123
+        }
+      },
+      "web": {
+        "enabled": false,
+        "framework": "vite-react",
+        "port": 5173
+      },
+      "mobile": {
+        "enabled": false,
+        "framework": "expo"
+      }
+    }
+  }
+}
