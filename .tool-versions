@@ -1,0 +1,2 @@
+# .tool-versions — run `asdf install` to provision exact versions
+python 3.12
