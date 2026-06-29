@@ -1,0 +1,17 @@
+# © 2026 Stacktora.com
+# Maintainer: support@stacktora.com  ·  https://github.com/stacktora/playground
+# .dockerignore — keep build context small & secrets out of images
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+README.md
+.github/
+Dockerfile
+docker-compose.yml
+*.log
+node_modules
+npm-debug.log
+dist
+coverage

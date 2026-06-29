@@ -1,0 +1,61 @@
+{
+  "stacktora": 1,
+  "generatedAt": "2026-06-29",
+  "stack": {
+    "runtime": "node",
+    "version": "24",
+    "datastores": [
+      "postgres"
+    ],
+    "services": [],
+    "tools": {
+      "packageManager": "npm",
+      "linter": "eslint",
+      "formatter": "prettier"
+    },
+    "config": {
+      "appName": "app",
+      "appPort": 3000,
+      "hotReload": true,
+      "seed": true,
+      "healthGate": true,
+      "worker": false,
+      "env": [
+        {
+          "key": "NODE_ENV",
+          "value": "development"
+        },
+        {
+          "key": "LOG_LEVEL",
+          "value": "debug"
+        }
+      ],
+      "outputs": {
+        "dockerfile": true,
+        "k8s": false,
+        "editorconfig": true,
+        "precommit": true,
+        "taskfile": false,
+        "envrc": false,
+        "gitpod": false,
+        "devcontainer": false,
+        "aliases": false
+      },
+      "svc": {
+        "postgres": {
+          "version": "18",
+          "port": 5432
+        }
+      },
+      "web": {
+        "enabled": false,
+        "framework": "vite-react",
+        "port": 5173
+      },
+      "mobile": {
+        "enabled": false,
+        "framework": "expo"
+      }
+    }
+  }
+}
