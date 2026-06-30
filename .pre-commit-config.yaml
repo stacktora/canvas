@@ -1,0 +1,23 @@
+# © 2026 Stacktora.com
+# Maintainer: support@stacktora.com  ·  https://github.com/stacktora/playground
+# .pre-commit-config.yaml — run `pre-commit install` once. (https://pre-commit.com)
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.6.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-added-large-files
+  - repo: local
+    hooks:
+      - id: eslint
+        name: eslint
+        entry: npx eslint
+        language: system
+        files: \.[jt]sx?$
+      - id: prettier
+        name: prettier
+        entry: npx prettier --check
+        language: system
+        files: \.[jt]sx?$
