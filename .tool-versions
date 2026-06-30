@@ -1,0 +1,4 @@
+# © 2026 Stacktora.com
+# Maintainer: support@stacktora.com  ·  https://github.com/stacktora/playground
+# .tool-versions — run `asdf install` to provision exact versions
+nodejs 24
